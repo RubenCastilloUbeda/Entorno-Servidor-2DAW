@@ -8,22 +8,25 @@ class EquipoRepositorio
 
     public function listarEquipos(): array
     {
-        // TODO: SELECT y disponibilidad agregada.
-        throw new LogicException('Pendiente de implementar');
+        return $this->pdo
+            ->query('SELECT * FROM equipo ORDER BY id DESC')
+            ->fetchAll();
     }
+
     public function listarPrestamos(): array
     {
-        // TODO: JOIN y orden de préstamos.
-        throw new LogicException('Pendiente de implementar');
+        // Completa la consulta con INNER JOIN.
+        return [];
     }
-    public function prestar(int $equipoId, string $persona): int
+
+    public function prestar(int $equipoId, string $persona): void
     {
-        // TODO: transacción, bloqueo de equipo y comprobación de disponibilidad.
-        throw new LogicException('Pendiente de implementar');
+        // Comprueba equipo, disponibilidad y registra el préstamo.
     }
+
     public function devolver(int $prestamoId): bool
     {
-        // TODO: actualizar solo los préstamos abiertos.
-        throw new LogicException('Pendiente de implementar');
+        // Cambia el estado solamente si el préstamo sigue abierto.
+        return false;
     }
 }
