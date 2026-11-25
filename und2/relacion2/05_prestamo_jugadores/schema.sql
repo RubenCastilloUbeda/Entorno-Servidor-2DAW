@@ -19,3 +19,8 @@ INSERT INTO equipo (nombre, unidades) VALUES
     ('Proyector portátil', 1),
     ('Tablet gráfica', 2),
     ('Micrófono USB', 3);
+
+INSERT INTO prestamo (equipo_id, persona, devuelto) VALUES 
+(1,'Ruben',0),
+(2,'Carlos',0),
+(3,'Juan',0);

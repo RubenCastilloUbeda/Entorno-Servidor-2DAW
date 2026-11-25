@@ -16,7 +16,7 @@ class EquipoRepositorio
     public function listarPrestamos(): array
     {
         // Completa la consulta con INNER JOIN.
-        return [];
+        return $this->pdo->query('SELECT * FROM prestamo ORDER BY id ASC')->fetchAll();
     }
 
     public function prestar(int $equipoId, string $persona): void
