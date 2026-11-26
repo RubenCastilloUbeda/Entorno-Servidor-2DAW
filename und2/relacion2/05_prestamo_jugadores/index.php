@@ -34,13 +34,13 @@ $prestamos =$nuevoRepo->listarPrestamos();
         <tr>
             <th>Nombre</th>
             <th>Unidades</th>
-            <th>Disponible</th>
+            <th>Disponibles</th>
         </tr>
         <?php foreach ($equipos as $equipo): ?>
             <tr>
                 <td><?= mostrar($equipo['nombre']) ?></td>
                 <td><?= (int)($equipo['unidades']) ?></td>
-                <td> Disponible </td>
+                <td><?= (int)($equipo['disponibles']) ?></td>
             </tr>
         <?php endforeach; ?>
     </table>
